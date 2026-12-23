@@ -12,6 +12,7 @@
 | [0287-find-the-duplicate-number](https://github.com/143Nikshit/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/143Nikshit/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/143Nikshit/LeetCode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
+| [1572-matrix-diagonal-sum](https://github.com/143Nikshit/LeetCode/tree/master/1572-matrix-diagonal-sum) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/143Nikshit/LeetCode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Sorting
 |  |
@@ -86,6 +87,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/143Nikshit/LeetCode/tree/master/0054-spiral-matrix) |
+| [1572-matrix-diagonal-sum](https://github.com/143Nikshit/LeetCode/tree/master/1572-matrix-diagonal-sum) |
 ## Simulation
 |  |
 | ------- |
