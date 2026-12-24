@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/143Nikshit/LeetCode/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/143Nikshit/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0054-spiral-matrix](https://github.com/143Nikshit/LeetCode/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/143Nikshit/LeetCode/tree/master/0074-search-a-2d-matrix) |
@@ -30,6 +31,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/143Nikshit/LeetCode/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/143Nikshit/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0287-find-the-duplicate-number](https://github.com/143Nikshit/LeetCode/tree/master/0287-find-the-duplicate-number) |
 ## Dynamic Programming
@@ -95,4 +97,8 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/143Nikshit/LeetCode/tree/master/0054-spiral-matrix) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/143Nikshit/LeetCode/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
