@@ -34,6 +34,7 @@
 | [0011-container-with-most-water](https://github.com/143Nikshit/LeetCode/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/143Nikshit/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0287-find-the-duplicate-number](https://github.com/143Nikshit/LeetCode/tree/master/0287-find-the-duplicate-number) |
+| [0443-string-compression](https://github.com/143Nikshit/LeetCode/tree/master/0443-string-compression) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -101,4 +102,8 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/143Nikshit/LeetCode/tree/master/0011-container-with-most-water) |
+## String
+|  |
+| ------- |
+| [0443-string-compression](https://github.com/143Nikshit/LeetCode/tree/master/0443-string-compression) |
 <!---LeetCode Topics End-->
