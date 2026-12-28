@@ -106,4 +106,5 @@
 |  |
 | ------- |
 | [0443-string-compression](https://github.com/143Nikshit/LeetCode/tree/master/0443-string-compression) |
+| [1446-consecutive-characters](https://github.com/143Nikshit/LeetCode/tree/master/1446-consecutive-characters) |
 <!---LeetCode Topics End-->
