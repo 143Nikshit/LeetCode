@@ -44,6 +44,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/143Nikshit/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0394-decode-string](https://github.com/143Nikshit/LeetCode/tree/master/0394-decode-string) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -105,6 +106,11 @@
 ## String
 |  |
 | ------- |
+| [0394-decode-string](https://github.com/143Nikshit/LeetCode/tree/master/0394-decode-string) |
 | [0443-string-compression](https://github.com/143Nikshit/LeetCode/tree/master/0443-string-compression) |
 | [1446-consecutive-characters](https://github.com/143Nikshit/LeetCode/tree/master/1446-consecutive-characters) |
+## Recursion
+|  |
+| ------- |
+| [0394-decode-string](https://github.com/143Nikshit/LeetCode/tree/master/0394-decode-string) |
 <!---LeetCode Topics End-->
